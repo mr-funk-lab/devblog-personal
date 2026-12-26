@@ -2713,7 +2713,7 @@
       "date": "",
       "title": "Creative Cloud Plugin Marketplace Updates for Developers",
       "author": "Avanish Gandhi",
-      "description": "Editor’s Note: “Welcome Avanish Gandhi, a Senior Product Manager at Adobe to the Tech Blog! Avanish manages Marketplace and plugin developers Distribution experiences for plugins ...",
+      "description": "Editor’s Note: ��Welcome Avanish Gandhi, a Senior Product Manager at Adobe to the Tech Blog! Avanish manages Marketplace and plugin developers Distribution experiences for plugins ...",
       "tags": "[\"plugins\",\"adobe exchange marketplace\",\"plugins marketplace\",\"extensibility\"]",
       "imageAlt": "",
       "robots": "",
@@ -3489,5 +3489,5 @@
     "updateNote"
   ],
   ":type": "sheet",
-  "generatedAt": "2026-12-22T23:43:48.373Z"
+  "generatedAt": "2026-12-26T05:12:14.228Z"
 }
